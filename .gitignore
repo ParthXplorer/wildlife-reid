@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+wildlife_work/
+*.npz
+!v3_leopard_landmarks/frozen/*.zip
+.DS_Store
